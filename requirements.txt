@@ -1,0 +1,4 @@
+-r town-story-engine/requirements.txt
+pocketsphinx==5.0.4
+imageio-ffmpeg==0.8.2
+./earshot

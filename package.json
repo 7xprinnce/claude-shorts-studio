@@ -1,0 +1,20 @@
+{
+  "name": "claude-shorts-studio",
+  "private": true,
+  "scripts": {
+    "cartoon": "remotion studio cartoon/index.tsx",
+    "still": "remotion still cartoon/index.tsx BridgeShort exports/cartoon.png --frame=30 --scale=0.5 --gl=angle",
+    "cartoon:render": "remotion render cartoon/index.tsx BridgeShort exports/cartoon.mp4 --gl=angle --concurrency=1"
+  },
+  "dependencies": {
+    "@react-three/fiber": "^9.7.0",
+    "@react-three/postprocessing": "^3.0.4",
+    "@remotion/cli": "4.0.553",
+    "@remotion/three": "4.0.553",
+    "postprocessing": "^6.36.0",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "remotion": "4.0.553",
+    "three": "~0.186.0"
+  }
+}
